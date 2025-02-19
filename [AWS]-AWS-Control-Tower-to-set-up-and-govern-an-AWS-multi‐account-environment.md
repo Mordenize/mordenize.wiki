@@ -1,6 +1,7 @@
 Refs: 
 - [*DevSecOps with AWS - Multi Environment deployments ](https://dev.to/aws-builders/devsecops-with-aws-multi-environment-deployments-part-1-16i6)
 - [AWS Organizations and the dedicated account structure](https://docs.aws.amazon.com/prescriptive-guidance/latest/privacy-reference-architecture/organization-account-structure.html)
+- [What is Control Tower?](https://blog.kyobodts.co.kr/2022/08/19/aws-control-tower%EB%9E%80/)
 
 # Introduction
 This post will coverage some steps, architecture patterns, setups, bests practices and demonstrations to create a **multi-environment setup using AWS for deploying applications at enterprise scale**.
